@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title">
+  <title id="title">Gasolina ou Etanol</title>
+  <rect width="512" height="512" rx="96" fill="#0f766e"/>
+  <circle cx="374" cy="138" r="78" fill="#f7b731"/>
+  <path fill="#ffffff" d="M151 117h134c18 0 33 15 33 33v250H118V150c0-18 15-33 33-33Zm5 71v89h124v-89H156Zm-28 244h180c14 0 26 12 26 26v10H102v-10c0-14 12-26 26-26Z"/>
+  <path fill="#d9f3ee" d="M330 176h28c18 0 33 15 33 33v115c0 16 13 29 29 29s29-13 29-29V194c0-31-14-59-36-78l25-29c30 26 49 64 49 107v130c0 37-30 67-67 67s-67-30-67-67V209h-23v-33Z"/>
+  <text x="256" y="374" fill="#0f766e" font-family="Arial, Helvetica, sans-serif" font-size="82" font-weight="800" text-anchor="middle">73%</text>
+</svg>
